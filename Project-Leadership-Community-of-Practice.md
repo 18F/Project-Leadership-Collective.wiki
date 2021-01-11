@@ -2,9 +2,7 @@
 
 The Project Leadership Community of Practice (PL CoP) provides 18F staff an opportunity to share lessons learned, successes, new methods, and know how related to leading 18F project teams.
 
-More description here...
-
-**DevOps** is the practice of operations and development staff participating together in the entire service lifecycle operate rapidly changing resilient systems at scale.
+**[Project Leadership](https://handbook.tts.gsa.gov/leading-projects/)** is the practice of coordinating and representing a project, both to the partner and within 18F.  This Community of Practice is to help us learn from one each other about the practices and methods that help ensure project success.  
 
 **Upcoming Meetings**
 * January 2021?  
