@@ -12,8 +12,7 @@ The Project Leadership Community of Practice (PL CoP) provides 18F staff an oppo
 
 **Join**
 
-Please join us on the project leadership slack channel (#something).
-
+Please join us on the project leadership slack channel at [#18F-Project-Leadership-Community-of-Practice](https://gsa-tts.slack.com/archives/C01JFUE1Y58).
 
 
 **What We Do**
