@@ -5,7 +5,7 @@ The Project Leadership Community of Practice (PL CoP) provides 18F staff an oppo
 **[Project Leadership](https://handbook.tts.gsa.gov/leading-projects/)** is the practice of coordinating and representing a project, both to the partner and within 18F.  This Community of Practice is to help us learn from one each other about the practices and methods that help ensure project success.  
 
 **Upcoming Meetings**
-* January 2021?  
+* [January 2021?](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/January-2021:-Project-Impact-Initiative) 
 
 **Past Meetings**
 * 
