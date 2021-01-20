@@ -4,6 +4,23 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 
 **[Project Leadership](https://handbook.tts.gsa.gov/leading-projects/)** is the practice of coordinating and representing a project, both to the partner and within 18F.  This collective is to help us learn from one each other about the practices and methods that help ensure project success.  
 
+**Goals of the Project Leadership Collective:**
+ 
+* **Share** lessons learned between 18F staff on project leadership
+* **Identify** and share best practices and new methods
+* **Learn** about organizational initiatives and information that a lead is responsible for: Things like: Project Impact, Project Health, and other forthcoming initiatives
+* **Capture feedback** on organizational initiatives, ensuring they improve over time and have the intended impact for 18F and our partners
+* **Improve** your practice as a lead 
+* Identify and ask about concerns, questions and ideas in a **safe space** outside of your project team 
+* **Surface patterns** across project teams and share bottom-up knowledge necessary during handoffs between teams, term-outs, and other changes
+* Support the **continuity of institutional knowledge**
+
+**So that...**
+
+* We create the environment for consistent project outcomes 
+* We communicate implicit expectations for 18F project work, explicitly 
+* We communicate and manage expectations regarding what is expected of project leaders
+
 **Upcoming Meetings**
 * [January 2021?](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/January-2021:-Project-Impact-Initiative) 
 
