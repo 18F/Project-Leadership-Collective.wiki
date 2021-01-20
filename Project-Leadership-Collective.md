@@ -22,10 +22,10 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 * We communicate and manage expectations regarding what is expected of project leaders
 
 **Upcoming Meetings**
-* [February 2021: Project Impact Initiative](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/January-2021:-Project-Impact-Initiative) 
+* [February 2021: Project Impact Initiative](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/February-2021:-Project-Impact-Initiative) 
 
 **Past Meetings**
-* [March 2021: ](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/January-2021:-Project-Impact-Initiative)
+* [March 2021: ](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/February-2021:-Project-Impact-Initiative)
 
 **Join**
 
