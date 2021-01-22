@@ -1,4 +1,4 @@
-**Thursday, February 11, 2021 4:30PM - 5:00 PM ET**
+**Thursday, February 18, 2021**
 
 **Project Impact initiative**
 
