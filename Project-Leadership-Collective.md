@@ -29,7 +29,7 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 
 **Join**
 
-Please join us on the project leadership slack channel at [#18F-Project-Leadership-Community-of-Practice](https://app.slack.com/client/T025AQGAN/C01JFUE1Y58).
+Please join us on the project leadership slack channel at [#c-18F-Project-Leadership](https://app.slack.com/client/T025AQGAN/C01JFUE1Y58).
 
 
 **What We Do**
