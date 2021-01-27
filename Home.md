@@ -1,3 +1,3 @@
-Welcome to the Project-Leadership-Community-of-Practice wiki!
+Welcome to the Project-Leadership-Collective wiki!
 
-Project Leadership Community of Practice 
+[Project Leadership Collective home page](https://github.com/18F/Project-Leadership-Collective/wiki/Project-Leadership-Collective) 
