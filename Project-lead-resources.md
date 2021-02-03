@@ -8,7 +8,17 @@
 
 ## Project Resources
 
-### Throughout project
+### Internal team set-up
 
+### External kick-off
 
-### Kick-off
+### Sprint rituals
+
+### Discovery
+
+### Build
+
+### Vendor onboarding
+
+### Closeout
+
