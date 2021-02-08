@@ -8,10 +8,15 @@
 ## Project Resources
 
 ### Internal team set-up
-* [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
-* [Team Charter Template 1](https://docs.google.com/document/d/1J8MqOA-JkLKzSFTVxeXDQub7ZTsWuNq5nOZ_ACICdig/edit) | [Team Charter Template 2](https://docs.google.com/document/d/1XUPQ-UBEOoaLmLhUsp7ZPcZZhKBqd1DcSXM_pI-6yaA/edit#)
+* [Team charter template 1](https://docs.google.com/document/d/1J8MqOA-JkLKzSFTVxeXDQub7ZTsWuNq5nOZ_ACICdig/edit) | [Team Charter Template 2](https://docs.google.com/document/d/1XUPQ-UBEOoaLmLhUsp7ZPcZZhKBqd1DcSXM_pI-6yaA/edit#)
+* [Process: Project onboarding / offboarding checklist template](https://docs.google.com/spreadsheets/d/1PJDRzB9A7tAQnlJ_5aSOdkU43y-kbjGz9fdFV0wr6CY/edit)
+* [Onboarding: 18F intro to path analyses](https://docs.google.com/presentation/d/1R4CSVwIyslKWLJMISsIcbBgbuk-sCxqCnl-kVEkA5H4/edit)
+* [Project start draft guidance](https://docs.google.com/document/d/1jFGksReKrt2PY_QVe7fj1aOCcyjHlGPf5hkKgv7nuMA/edit)
+* [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
 
 ### External kick-off
+* [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
+* [Agency project lead and executive champion roles (for partners)](https://docs.google.com/document/d/1fQ20Qy-xqWgH1M0A0jsDCIUASdmNl7SrCGcwn3b7tiw/edit)
 
 ### Sprint rituals
 
