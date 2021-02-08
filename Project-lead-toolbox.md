@@ -13,6 +13,7 @@
 * [Onboarding: 18F intro to path analyses](https://docs.google.com/presentation/d/1R4CSVwIyslKWLJMISsIcbBgbuk-sCxqCnl-kVEkA5H4/edit)
 * [Project start draft guidance](https://docs.google.com/document/d/1jFGksReKrt2PY_QVe7fj1aOCcyjHlGPf5hkKgv7nuMA/edit)
 * [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
+* [Guide to onboarding new partners](https://docs.google.com/document/d/1be-BNtBuLjM8tbDAs9HtGHrCXkwwqFl31u0xhiZWFMA/edit)
 
 ### External kick-off
 * [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
