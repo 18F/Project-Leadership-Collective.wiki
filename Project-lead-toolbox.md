@@ -8,6 +8,8 @@
 ## Project Resources
 
 ### Internal team set-up
+* [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
+* [Team Charter Template 1](https://docs.google.com/document/d/1J8MqOA-JkLKzSFTVxeXDQub7ZTsWuNq5nOZ_ACICdig/edit) | [Team Charter Template 2](https://docs.google.com/document/d/1XUPQ-UBEOoaLmLhUsp7ZPcZZhKBqd1DcSXM_pI-6yaA/edit#)
 
 ### External kick-off
 
