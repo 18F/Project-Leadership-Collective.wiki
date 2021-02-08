@@ -19,6 +19,7 @@
 * [Agency project lead and executive champion roles (for partners)](https://docs.google.com/document/d/1fQ20Qy-xqWgH1M0A0jsDCIUASdmNl7SrCGcwn3b7tiw/edit)
 
 ### Sprint rituals
+* [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
 
 ### Discovery
 
@@ -27,4 +28,4 @@
 ### Vendor onboarding
 
 ### Closeout
-
+[How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
