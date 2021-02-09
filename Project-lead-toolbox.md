@@ -4,6 +4,7 @@
   * List will grow over time
   * Filterable by project type, project phase, and more
   * Filterable by recommended / unreviewed
+  * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
 
 ## Project Resources
 
