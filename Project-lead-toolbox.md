@@ -14,6 +14,7 @@
 * [Project start draft guidance](https://docs.google.com/document/d/1jFGksReKrt2PY_QVe7fj1aOCcyjHlGPf5hkKgv7nuMA/edit)
 * [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
 * [Guide to onboarding new partners](https://docs.google.com/document/d/1be-BNtBuLjM8tbDAs9HtGHrCXkwwqFl31u0xhiZWFMA/edit)
+* [Stakeholder management plan [Mural]](https://app.mural.co/t/gsa6/template/0f98ea7f-db26-444c-b1d4-882e3c75cd09)
 
 ### External kick-off
 * [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
