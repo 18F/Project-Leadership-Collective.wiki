@@ -1,6 +1,6 @@
 * TTS Handbook [Leading Projects at 18F](https://handbook.tts.gsa.gov/leading-projects/)
 * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
-* Project resources Airtable view: [Managing Project Resources](https://airtable.com/shr6fVT6bvANRe5LI)
+* [Project Resources Library: Managing Projects [AirTable]](https://airtable.com/shrD1IgWO7TS605XY)
   * List will grow over time
   * Filterable by project type, project phase, and more
   * Filterable by recommended / unreviewed
