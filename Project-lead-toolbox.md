@@ -24,7 +24,7 @@
 ### Rituals (sprint, etc)
 * [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
 * [Retro [Mural]](https://app.mural.co/t/gsa6/template/16b8b311-46f1-4ff8-a08b-cef876f4f1de)
-* Project Health Check
+* [Project Health Check](https://airtable.com/shrvaV9rDyifdSUbA)
 * [Weekly ship template](https://docs.google.com/document/d/1ulPzFvBLunXm3MD0xL8nPzlJDOoFJbNLPo0Sl6ph99Q/edit)
 
 ### Discovery
