@@ -22,6 +22,7 @@
 
 ### Sprint rituals
 * [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
+* [Retro [Mural]](https://app.mural.co/t/gsa6/template/16b8b311-46f1-4ff8-a08b-cef876f4f1de)
 
 ### Discovery
 
