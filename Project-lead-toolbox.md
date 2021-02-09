@@ -20,9 +20,10 @@
 * [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
 * [Agency project lead and executive champion roles](https://docs.google.com/document/d/1fQ20Qy-xqWgH1M0A0jsDCIUASdmNl7SrCGcwn3b7tiw/edit) (for partners)
 
-### Sprint rituals
+### Rituals (sprint, etc)
 * [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
 * [Retro [Mural]](https://app.mural.co/t/gsa6/template/16b8b311-46f1-4ff8-a08b-cef876f4f1de)
+* Project Health Check
 
 ### Discovery
 
@@ -31,4 +32,5 @@
 ### Vendor onboarding
 
 ### Closeout
-[How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
+* [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
+* Post-mortem
