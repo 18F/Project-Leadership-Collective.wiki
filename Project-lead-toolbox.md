@@ -19,6 +19,7 @@
 ### External kick-off
 * [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
 * [Agency project lead and executive champion roles](https://docs.google.com/document/d/1fQ20Qy-xqWgH1M0A0jsDCIUASdmNl7SrCGcwn3b7tiw/edit) (for partners)
+* [Skills heuristics template](https://docs.google.com/document/d/1VegOEZF6yAvwYNPQ7evvj1KhOCeO6I_hcuoB9z9DFPI/edit)
 
 ### Rituals (sprint, etc)
 * [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
