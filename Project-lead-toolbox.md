@@ -25,10 +25,14 @@
 ### Rituals (sprint, etc)
 * [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
 * [Retro [Mural]](https://app.mural.co/t/gsa6/template/16b8b311-46f1-4ff8-a08b-cef876f4f1de)
+* Sprint Planning
+* Sprint Review
 * [Project Health Check](https://airtable.com/shrvaV9rDyifdSUbA) | [Project Health Check readMe](https://docs.google.com/document/d/1ioo5lfRyoenhzpU_QdLhRYL12Sb-3eXtibvl0Qi1Mdg/edit) | [Project Health Check mural template](https://app.mural.co/invitation/mural/gsa6/1581525922746?sender=saraheckert2047&key=20abd6f2-93c1-49ef-b091-8ab3365c00c2)
 * [Weekly ship template](https://docs.google.com/document/d/1ulPzFvBLunXm3MD0xL8nPzlJDOoFJbNLPo0Sl6ph99Q/edit)
 
 ### Discovery
+* Interview Data Base
+* Interview Templates
 
 ### Build
 
