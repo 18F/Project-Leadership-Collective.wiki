@@ -34,9 +34,21 @@
 * Interview Data Base
 * Interview Templates
 
+### Synthesis
+* Journey Map
+* System Map
+* Wardley Map
+* Governance Map
+
 ### Build
 
-### Vendor onboarding
+### Presentations to Partner
+* Midpoint Presentation (Discovery)
+* Midpoint Presentation (E&I)
+* Final Presentation (Discovery)
+* Final Presentation (E&I)
+
+### Vendor Onboarding
 
 ### Closeout
 * [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
