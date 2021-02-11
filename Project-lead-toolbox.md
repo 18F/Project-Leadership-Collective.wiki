@@ -13,6 +13,7 @@
 ## Project Resources (linear)
 
 ### Internal team set-up
+* Objective/goal: 
 * [Team charter template 1](https://docs.google.com/document/d/1J8MqOA-JkLKzSFTVxeXDQub7ZTsWuNq5nOZ_ACICdig/edit) | [Team Charter Template 2](https://docs.google.com/document/d/1XUPQ-UBEOoaLmLhUsp7ZPcZZhKBqd1DcSXM_pI-6yaA/edit#)
 * [Process: Project onboarding / offboarding checklist template](https://docs.google.com/spreadsheets/d/1PJDRzB9A7tAQnlJ_5aSOdkU43y-kbjGz9fdFV0wr6CY/edit)
 * [Onboarding: 18F intro to path analyses](https://docs.google.com/presentation/d/1R4CSVwIyslKWLJMISsIcbBgbuk-sCxqCnl-kVEkA5H4/edit)
@@ -22,12 +23,14 @@
 * Research Plan
 
 ### External kick-off
+* Objective/goal: 
 * [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
 * [Agency project lead and executive champion roles](https://docs.google.com/document/d/1fQ20Qy-xqWgH1M0A0jsDCIUASdmNl7SrCGcwn3b7tiw/edit) (for partners)
 * [Skills heuristics template](https://docs.google.com/document/d/1VegOEZF6yAvwYNPQ7evvj1KhOCeO6I_hcuoB9z9DFPI/edit)
 * Kickoff slide deck template
 
 ### Rituals (sprint, etc)
+* Objective/goal: 
 * [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
 * [Retro [Mural]](https://app.mural.co/t/gsa6/template/16b8b311-46f1-4ff8-a08b-cef876f4f1de)
 * Sprint Planning
@@ -36,20 +39,24 @@
 * [Weekly ship template](https://docs.google.com/document/d/1ulPzFvBLunXm3MD0xL8nPzlJDOoFJbNLPo0Sl6ph99Q/edit)
 
 ### Discovery
+* Objective/goal: 
 * Interview tracker
 * Interview Data Base
 * Interview Templates
 
 ### Synthesis
+* Objective/goal: 
 * Journey Map
 * System Map
 * Wardley Map
 * Governance Map
 
 ### Build
+* Objective/goal: 
 * Accessibility
 
 ### Presentations to Partner
+* Objective/goal: 
 * [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
 * Midpoint Presentation (Discovery)
 * Midpoint Presentation (E&I)
@@ -57,7 +64,9 @@
 * Final Presentation (E&I)
 
 ### Vendor Onboarding
+* Objective/goal: 
 
 ### Closeout
+* Objective/goal: 
 * [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
 * Post-mortem
