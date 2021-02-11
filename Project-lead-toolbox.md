@@ -6,7 +6,11 @@
   * Filterable by recommended / unreviewed
   * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
 
-## Project Resources
+## Project Moments
+### 
+### Project Pivots
+
+## Project Resources (linear)
 
 ### Internal team set-up
 * [Team charter template 1](https://docs.google.com/document/d/1J8MqOA-JkLKzSFTVxeXDQub7ZTsWuNq5nOZ_ACICdig/edit) | [Team Charter Template 2](https://docs.google.com/document/d/1XUPQ-UBEOoaLmLhUsp7ZPcZZhKBqd1DcSXM_pI-6yaA/edit#)
