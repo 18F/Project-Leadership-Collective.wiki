@@ -13,7 +13,6 @@
 * [Process: Project onboarding / offboarding checklist template](https://docs.google.com/spreadsheets/d/1PJDRzB9A7tAQnlJ_5aSOdkU43y-kbjGz9fdFV0wr6CY/edit)
 * [Onboarding: 18F intro to path analyses](https://docs.google.com/presentation/d/1R4CSVwIyslKWLJMISsIcbBgbuk-sCxqCnl-kVEkA5H4/edit)
 * [Project start draft guidance](https://docs.google.com/document/d/1jFGksReKrt2PY_QVe7fj1aOCcyjHlGPf5hkKgv7nuMA/edit)
-* [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
 * [Guide to onboarding new partners](https://docs.google.com/document/d/1be-BNtBuLjM8tbDAs9HtGHrCXkwwqFl31u0xhiZWFMA/edit)
 * [Stakeholder management plan [Mural]](https://app.mural.co/t/gsa6/template/0f98ea7f-db26-444c-b1d4-882e3c75cd09)
 * Research Plan
@@ -46,6 +45,7 @@
 ### Build
 
 ### Presentations to Partner
+* [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
 * Midpoint Presentation (Discovery)
 * Midpoint Presentation (E&I)
 * Final Presentation (Discovery)
