@@ -8,9 +8,18 @@
 
 ## Project Moments
 ### Managing Budget and Scope
- * Templates or examples
-### Project Pivots
+* Objective/goal: 
 * Templates or examples
+### Project Pivots
+* Objective/goal: 
+* Templates or examples
+### Managing Risk and Conflict
+* Objective/goal: 
+* Examples or templates
+### Stakeholder Management
+* Objective/goal: 
+* Examples
+
 ## Project Resources (linear)
 
 ### Internal team set-up
