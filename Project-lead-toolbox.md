@@ -7,9 +7,10 @@
   * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
 
 ## Project Moments
-### 
+### Managing Budget and Scope
+ * Templates or examples
 ### Project Pivots
-
+* Templates or examples
 ## Project Resources (linear)
 
 ### Internal team set-up
