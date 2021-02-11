@@ -6,7 +6,7 @@
   * Filterable by recommended / unreviewed
   * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
 
-## Project Moments
+## Project Resources (by topic/purpose) 
 ### Managing Budget and Scope
 * Objective/goal: 
 * Templates or examples
@@ -20,7 +20,7 @@
 * Objective/goal: 
 * Examples
 
-## Project Resources (linear)
+## Project Resources (by milestone)
 
 ### Internal team set-up
 * Objective/goal: 
