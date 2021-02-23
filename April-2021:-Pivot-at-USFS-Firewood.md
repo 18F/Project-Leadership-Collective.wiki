@@ -1,4 +1,4 @@
-**Friday, April 26, 1:30pm ET, 2021**
+**Friday, April 23, 1:30pm ET, 2021**
 
 **Pivot at USFS Firewood**
 
