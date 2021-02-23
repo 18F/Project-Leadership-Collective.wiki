@@ -24,7 +24,8 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 **Upcoming Meetings**
 * [February 2021: Project Impact Initiative](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/February-2021:-Project-Impact-Initiative) 
 * [March 2021: Project Resource Library](https://github.com/18F/Project-Leadership-Collective/wiki/March-2021:-Project-Resource-Library)
-* [April 2021: Post Award Roles](https://github.com/18F/Project-Leadership-Collective/wiki/April-2021:-Post-Award-Roles)
+* [April 2021: Pivot at USFS Firewood](https://github.com/18F/Project-Leadership-Collective/wiki/April-2021:-Pivot-at-USFS-Firewood)
+* [May 2021: Post Award Roles](https://github.com/18F/Project-Leadership-Collective/wiki/May-2021:-Post-Award-Roles)
 
 **Past Meetings**
 * ...more to come!  
