@@ -2,8 +2,8 @@
 * Toolbox will provide links to Project Resource Library to ensure available tools are most relevant.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, E&I, etc).  
 * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
 * Other project leadership resources available here: 
- * TTS Handbook [Leading Projects at 18F](https://handbook.tts.gsa.gov/leading-projects/)
- * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
+   * TTS Handbook [Leading Projects at 18F](https://handbook.tts.gsa.gov/leading-projects/)
+   * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
 
 
 ## Project Resources (by topic/purpose) 
