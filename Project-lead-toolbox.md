@@ -48,7 +48,7 @@
 * Link to project reflections (lessons learned):  
 
 ### Recurring rituals (sprint, etc)
-* Objective/goal: 
+* Objective/goal: the tools necessary or helpful in making the regularly occurring agile ceremonies happen!  
 * Link to project resource library (PRL): 
 * Link to project reflections (lessons learned):  
 
