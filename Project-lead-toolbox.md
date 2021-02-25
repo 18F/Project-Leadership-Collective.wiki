@@ -1,3 +1,5 @@
+## Overview
+* Toolbox will provide links to Project Resource Library to ensure available tools are most relevant.  Tools listed here will be related to Project Leadership, and less on chapter based skills (ie: engineering, product management) or types of project work (discovery, synthesis, etc).  
 * TTS Handbook [Leading Projects at 18F](https://handbook.tts.gsa.gov/leading-projects/)
 * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
 * [Project Resources Library: Managing Projects [AirTable]](https://airtable.com/shrD1IgWO7TS605XY)
@@ -7,69 +9,57 @@
   * Form to [add resources to the Project Resources Library](https://airtable.com/shrEP5QMoxFTrCiTJ) -- Please do!
 
 ## Project Resources (by topic/purpose) 
-### Managing Budget and Scope
-* Objective/goal: 
-* Templates or examples
-### Project Pivots
-* Objective/goal: 
-* Templates or examples
-### Managing Risk and Conflict
-* Objective/goal: 
-* Examples or templates
-### Stakeholder Management
-* Objective/goal: 
-* Examples
 
-test
+### Managing Budget and Scope
+* Objective/goal: keeping track of project’s goal, problem statement, existing budget and time remaining on phase.
+* Link to project resource library (PRL): 
+* Link to project reflections (lessons learned):  
+
+### Project Pivots
+* Objective/goal: working with the partner to reassess the projects direction and goals.  This can include the work necessary to help the partner understand 18F practices, and how methods employed are producing results to date.   
+* Link to project resource library (PRL): 
+* Link to project reflections (lessons learned):  
+
+### Managing Risk and Conflict
+* Objective/goal: Managing disagreement, misalignment, and other potential or developing issues with partner or project work.  
+* Link to project resource library (PRL): 
+* Link to project reflections (lessons learned):  
+
+### Stakeholder Management
+* Objective/goal: Keeping organizational leads (supervisor, chief information officer (CIO), other organizational leads) subject matter experts (SMEs), support leads (engineering, content) aligned and bought in on the strategy for moving forward.
+* Link to project resource library (PRL): 
+* Link to project reflections (lessons learned):  
+
+### Team Alignment
+* Objective/goal: Getting the project team on the same page!  These resources can be valuable for the internal 18F team getting to know one another and setting work expectations. These tools can also be helpful in setting up healthy working relationships with our 18F partners and product owners, too.  
+* Link to project resource library (PRL): 
+* Link to project reflections (lessons learned):  
+
+
 
 ## Project Resources (by milestone)
 
 ### Internal team set-up
-* Objective/goal: 
-* [Team charter template 1](https://docs.google.com/document/d/1J8MqOA-JkLKzSFTVxeXDQub7ZTsWuNq5nOZ_ACICdig/edit) | [Team Charter Template 2](https://docs.google.com/document/d/1XUPQ-UBEOoaLmLhUsp7ZPcZZhKBqd1DcSXM_pI-6yaA/edit#)
-* [Process: Project onboarding / offboarding checklist template](https://docs.google.com/spreadsheets/d/1PJDRzB9A7tAQnlJ_5aSOdkU43y-kbjGz9fdFV0wr6CY/edit)
-* [Onboarding: 18F intro to path analyses](https://docs.google.com/presentation/d/1R4CSVwIyslKWLJMISsIcbBgbuk-sCxqCnl-kVEkA5H4/edit)
-* [Project start draft guidance](https://docs.google.com/document/d/1jFGksReKrt2PY_QVe7fj1aOCcyjHlGPf5hkKgv7nuMA/edit)
-* [Guide to onboarding new partners](https://docs.google.com/document/d/1be-BNtBuLjM8tbDAs9HtGHrCXkwwqFl31u0xhiZWFMA/edit)
-* [Stakeholder management plan [Mural]](https://app.mural.co/t/gsa6/template/0f98ea7f-db26-444c-b1d4-882e3c75cd09)
-* Research Plan
+* Objective/goal: getting to know each of the 18F team members, setting up healthy working relationships and expectations, building out the tools to manage the regular ceremonies and development of products 
+* [Link to project resource library (PRL)](https://airtable.com/shrRKLdCeK30WHmt8) 
+* Link to project reflections (lessons learned):  
 
 ### External kick-off
-* Objective/goal: 
-* [Before your 18F project begins](https://docs.google.com/document/d/1SnhDpLmvvbCbfD0USDgvc_zVYD1XnvIR3ZpQQEPHaYM/edit) (for partners)
-* [Agency project lead and executive champion roles](https://docs.google.com/document/d/1fQ20Qy-xqWgH1M0A0jsDCIUASdmNl7SrCGcwn3b7tiw/edit) (for partners)
-* [Skills heuristics template](https://docs.google.com/document/d/1VegOEZF6yAvwYNPQ7evvj1KhOCeO6I_hcuoB9z9DFPI/edit)
-* Kickoff slide deck template
+* Objective/goal: getting to know the partner, introducing the partner to 18F and the team, introducing the partner to 18F work methods and philosophy, and discussing scope of work.
+* [Link to project resource library (PRL)](https://airtable.com/shrpfi1U6lMuOE6kO)
+* Link to project reflections (lessons learned):  
 
-### Rituals (sprint, etc)
+### Recurring rituals (sprint, etc)
 * Objective/goal: 
-* [Risk tracker template](https://docs.google.com/spreadsheets/d/1vdCD4fUdauwdm_Ru17qxPm09820lXHfRcKBroNTUs84/edit#gid=0)
-* [Retro [Mural]](https://app.mural.co/t/gsa6/template/16b8b311-46f1-4ff8-a08b-cef876f4f1de)
-* Sprint Planning
-* Sprint Review
-* [Project Health Check](https://airtable.com/shrvaV9rDyifdSUbA) | [Project Health Check readMe](https://docs.google.com/document/d/1ioo5lfRyoenhzpU_QdLhRYL12Sb-3eXtibvl0Qi1Mdg/edit) | [Project Health Check mural template](https://app.mural.co/invitation/mural/gsa6/1581525922746?sender=saraheckert2047&key=20abd6f2-93c1-49ef-b091-8ab3365c00c2)
-* [Weekly ship template](https://docs.google.com/document/d/1ulPzFvBLunXm3MD0xL8nPzlJDOoFJbNLPo0Sl6ph99Q/edit)
+* Link to project resource library (PRL): 
+* Link to project reflections (lessons learned):  
 
-### Discovery
-* Objective/goal: 
-* Interview tracker
-* Interview Data Base
-* Interview Templates
 
-### Synthesis
-* Objective/goal: 
-* Journey Map
-* System Map
-* Wardley Map
-* Governance Map
-
-### Build
-* Objective/goal: 
-* Accessibility
 
 ### Presentations to Partner
 * Objective/goal: 
 * [18F visual identity guide: how to use 18F google doc templates](https://brand.18f.gov/templates/)
+* [How to design a better deck](https://docs.google.com/presentation/d/1WMbN1feG1bMhaFx5YbXoYUTE7xgZdMewMaQBZeL3YmA/edit)
 * Midpoint Presentation (Discovery)
 * Midpoint Presentation (E&I)
 * Final Presentation (Discovery)
@@ -81,4 +71,7 @@ test
 ### Closeout
 * Objective/goal: 
 * [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
+* [Project closeout checklist](https://docs.google.com/document/d/1AnY9XJWHABoKgJfmuP8IKccbeNt-P8YXi0FbMVZQFjw/edit)
 * Post-mortem
+
+
