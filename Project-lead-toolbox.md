@@ -10,27 +10,27 @@
 
 ### Managing Budget and Scope
 * Objective/goal: keeping track of project’s goal, problem statement, existing budget and time remaining on phase.
-* [Link to project resource library (PRL)]()
+* Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
 ### Project Pivots
 * Objective/goal: working with the partner to reassess the projects direction and goals.  This can include the work necessary to help the partner understand 18F practices, and how methods employed are producing results to date.   
-* [Link to project resource library (PRL)]() 
+* Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
 ### Managing Risk and Conflict
 * Objective/goal: Managing disagreement, misalignment, and other potential or developing issues with partner or project work.  
-* [Link to project resource library (PRL)]()
+* Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
 ### Stakeholder Management
 * Objective/goal: Keeping organizational leads (supervisor, chief information officer (CIO), other organizational leads) subject matter experts (SMEs), support leads (engineering, content) aligned and bought in on the strategy for moving forward.
-* [Link to project resource library (PRL)]()
+* Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
 ### Team Alignment
 * Objective/goal: Getting the project team on the same page!  These resources can be valuable for the internal 18F team getting to know one another and setting work expectations. These tools can also be helpful in setting up healthy working relationships with our 18F partners and product owners, too.  
-* [Link to project resource library (PRL)]()
+* Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
 
@@ -49,7 +49,7 @@
 
 ### Recurring rituals (sprint, etc)
 * Objective/goal: the tools necessary or helpful in making the regularly occurring agile ceremonies happen!  
-* Link to project resource library (PRL): 
+* Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
 
@@ -65,9 +65,15 @@
 
 ### Vendor Onboarding
 * Objective/goal: 
+* [Link to project resource library (PRL)](https://airtable.com/shr1VkGCQ2r3G0B6D)
+* Link to project reflections (lessons learned):  
 
 ### Closeout
 * Objective/goal: 
+* [Link to project resource library (PRL)](https://airtable.com/shrk41zmbOMtm5lBz)
+* Link to project reflections (lessons learned):  
 * [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
 * [Project closeout checklist](https://docs.google.com/document/d/1AnY9XJWHABoKgJfmuP8IKccbeNt-P8YXi0FbMVZQFjw/edit)
 * Post-mortem
+
+
