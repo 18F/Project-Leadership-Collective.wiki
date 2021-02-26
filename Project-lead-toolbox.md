@@ -33,6 +33,10 @@
 * Link to project resource library (PRL)
 * Link to project reflections (lessons learned):  
 
+### Setting up collaboration tools with partner
+* Objective/goal: list of tools to facilitate collaboration and communication with parnter, to help you "meet them where they're at".  
+* [Link to collaboration tools](https://docs.google.com/spreadsheets/d/1zmrTVcKITufetjFnOkqWVcjlm3uKJqCEDrfo13DN_68/edit#gid=0)
+* Link to project reflections (lessons learned):  
 
 
 ## Project Resources (by milestone)
