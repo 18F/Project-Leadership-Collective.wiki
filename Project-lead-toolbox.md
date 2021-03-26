@@ -6,39 +6,6 @@
    * Drive 18F Team Folder > [Project resources](https://drive.google.com/drive/folders/1L9qqS6-b-emvlWJ4JPCG58LW62bbV361)
 
 
-## Project Resources (by topic/purpose) 
-
-### Managing Budget and Scope
-* Objective/goal: keeping track of project’s goal, problem statement, existing budget and time remaining on phase.
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Project Pivots
-* Objective/goal: working with the partner to reassess the projects direction and goals.  This can include the work necessary to help the partner understand 18F practices, and how methods employed are producing results to date.   
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Managing Risk and Conflict
-* Objective/goal: Managing disagreement, misalignment, and other potential or developing issues with partner or project work.  
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Stakeholder Management
-* Objective/goal: Keeping organizational leads (supervisor, chief information officer (CIO), other organizational leads) subject matter experts (SMEs), support leads (engineering, content) aligned and bought in on the strategy for moving forward.
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Team Alignment
-* Objective/goal: Getting the project team on the same page!  These resources can be valuable for the internal 18F team getting to know one another and setting work expectations. These tools can also be helpful in setting up healthy working relationships with our 18F partners and product owners, too.  
-* Link to project resource library (PRL)
-* Link to project reflections (lessons learned):  
-
-### Setting up collaboration tools with partner
-* Objective/goal: list of tools to facilitate collaboration and communication with parnter, to help you "meet them where they're at".  
-* [Link to collaboration tools](https://docs.google.com/spreadsheets/d/1zmrTVcKITufetjFnOkqWVcjlm3uKJqCEDrfo13DN_68/edit#gid=0)
-* Link to project reflections (lessons learned):  
-
-
 ## Project Resources (by milestone)
 
 ### Internal team set-up
@@ -80,4 +47,34 @@
 * [Project closeout checklist](https://docs.google.com/document/d/1AnY9XJWHABoKgJfmuP8IKccbeNt-P8YXi0FbMVZQFjw/edit)
 * Post-mortem
 
+## Project Resources (by topic/purpose) 
 
+### Managing Budget and Scope
+* Objective/goal: keeping track of project’s goal, problem statement, existing budget and time remaining on phase.
+* Link to project resource library (PRL)
+* Link to project reflections (lessons learned):  
+
+### Project Pivots
+* Objective/goal: working with the partner to reassess the projects direction and goals.  This can include the work necessary to help the partner understand 18F practices, and how methods employed are producing results to date.   
+* Link to project resource library (PRL)
+* Link to project reflections (lessons learned):  
+
+### Managing Risk and Conflict
+* Objective/goal: Managing disagreement, misalignment, and other potential or developing issues with partner or project work.  
+* Link to project resource library (PRL)
+* Link to project reflections (lessons learned):  
+
+### Stakeholder Management
+* Objective/goal: Keeping organizational leads (supervisor, chief information officer (CIO), other organizational leads) subject matter experts (SMEs), support leads (engineering, content) aligned and bought in on the strategy for moving forward.
+* Link to project resource library (PRL)
+* Link to project reflections (lessons learned):  
+
+### Team Alignment
+* Objective/goal: Getting the project team on the same page!  These resources can be valuable for the internal 18F team getting to know one another and setting work expectations. These tools can also be helpful in setting up healthy working relationships with our 18F partners and product owners, too.  
+* Link to project resource library (PRL)
+* Link to project reflections (lessons learned):  
+
+### Setting up collaboration tools with partner
+* Objective/goal: list of tools to facilitate collaboration and communication with parnter, to help you "meet them where they're at".  
+* [Link to collaboration tools](https://docs.google.com/spreadsheets/d/1zmrTVcKITufetjFnOkqWVcjlm3uKJqCEDrfo13DN_68/edit#gid=0)
+* Link to project reflections (lessons learned):  
