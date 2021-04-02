@@ -42,7 +42,7 @@
 ### Closeout
 * Objective/goal: 
 * [Link to project resource library (PRL)](https://airtable.com/shrk41zmbOMtm5lBz)
-* [Project reflections (lessons learned) toolkit[(https://drive.google.com/drive/folders/152V0H5x43n6cBShUiW2KaSV-Re1jZsjG) (Drive folder w/templates & guide)
+* [Project reflections toolkit](https://drive.google.com/drive/folders/152V0H5x43n6cBShUiW2KaSV-Re1jZsjG) (Drive folder w/templates & guide)
 * [How do we stop, pause, re-scope, re-staff, or pivot a project?](https://docs.google.com/document/d/1YVEKBB8R2H_lGZDzWwu25SFN6fMAgrwZ2W997pZm7Z0/edit)
 * [Project closeout checklist](https://docs.google.com/document/d/1AnY9XJWHABoKgJfmuP8IKccbeNt-P8YXi0FbMVZQFjw/edit)
 * Post-mortem
