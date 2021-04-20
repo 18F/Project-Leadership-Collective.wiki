@@ -42,6 +42,7 @@ Passcode: 561360
 
 
 **CC**
+
 https://www.captionedtext.com/client/event.aspx?EventID=4772908&CustomerID=321
 
 [Project Leadership Collective homepage](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/Project-Leadership-Collective)
