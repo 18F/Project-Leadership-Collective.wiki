@@ -4,7 +4,9 @@
 
 We'll be discussing the following topics: 
 * **Pressure from a partner on altering findings:** As an agile organization, we're clearly all about feedback.  Sometimes that can be levered a bit too much by the partner as an opportunity to go beyond minor editing to the point of the partner trying to alter the recommendations.  Share your thoughts and experiences dealing with this!  
-* **Calendar Tetris:**  How have you and your team worked through the challenges in finding project / team time?  Any best practices for defraging calendars?  Join and share!   
+* **Calendar Tetris:**  How have you and your team worked through the challenges in finding project / team time?  Any best practices for de-fraging calendars?  Join and share!  
+
+Folks can add and vote on topics in [this document](https://docs.google.com/document/d/1hiPRjyxFrD8NtqU_j1skIuCL84o-gpUoTlt0gzcSXfo/edit).   
 
 **Speaker**
 
