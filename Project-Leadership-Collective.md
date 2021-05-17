@@ -21,14 +21,16 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 * We communicate implicit expectations for 18F project work, explicitly 
 * We communicate and manage expectations regarding what is expected of project leaders
 
-**Upcoming Meetings**
+**Recurring PLC Lean Coffees**
+* We'll host recurring Lean Coffees on the first friday of every month.  [Details here](https://github.com/18F/Project-Leadership-Collective/wiki/Project-Leadership-Collective-Monthly-Lean-Coffee)! 
 
-* [April 2021: Lean Coffee](https://github.com/18F/Project-Leadership-Collective/wiki/April-2021:-Lean-Coffee)
+**Upcoming Meetings**
 * [May 2021: Post Award Roles](https://github.com/18F/Project-Leadership-Collective/wiki/May-2021:-Post-Award-Roles)
 * June
 * [July: Pivot at USFS Firewood](https://github.com/18F/Project-Leadership-Collective/wiki/July-2021:-Pivot-at-USFS-Firewood)
 
 **Past Meetings**
+* [April 2021: Lean Coffee](https://github.com/18F/Project-Leadership-Collective/wiki/April-2021:-Lean-Coffee)
 * [March 2021: Project Resource Library](https://github.com/18F/Project-Leadership-Collective/wiki/March-2021:-Project-Resource-Library)
 * [February 2021: Project Impact Initiative](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/February-2021:-Project-Impact-Initiative)  
 
