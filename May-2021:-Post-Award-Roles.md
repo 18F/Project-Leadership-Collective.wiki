@@ -2,13 +2,11 @@
 
 **Post Award Roles**
 
-One sentence summary
-
-One paragraph description
+Miatta will discuss lessons learned from the post award phase of several engagements and the roles 18F plays with our agency partners to ensure successful performance outcomes.
 
 **Speaker**
 
-**Miatta and others** is/are (bios)
+**Miatta Myers** (she/her) is an experienced Acquisition Lead working in the Acquisition Chapter at 18F.
 
 **Join**
 
