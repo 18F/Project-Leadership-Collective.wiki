@@ -37,7 +37,7 @@
 ### Vendor onboarding & post-award management
 * Objective/goal: 
 * [Project resource library (PRL)](https://airtable.com/shr1VkGCQ2r3G0B6D)
-* [PLC session: Miatta Myers on post-award management](https://github.com/18F/Project-Leadership-Collective/wiki/May-2021:-Post-Award-Roles) 
+* [PLC session: Miatta Myers on post-award management](https://drive.google.com/file/d/19WpkmyKONmgW6EYFvMIUJTHHs2AXZ5wS/view?usp=sharing) 
 
 ### Closeout
 * Objective/goal: 
