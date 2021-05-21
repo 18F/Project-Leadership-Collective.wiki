@@ -34,10 +34,10 @@
 * Final Presentation (Discovery)
 * Final Presentation (E&I)
 
-### Vendor Onboarding
+### Vendor onboarding & post-award management
 * Objective/goal: 
-* [Link to project resource library (PRL)](https://airtable.com/shr1VkGCQ2r3G0B6D)
-* Link to project reflections (lessons learned):  
+* [Project resource library (PRL)](https://airtable.com/shr1VkGCQ2r3G0B6D)
+* [PLC session: Miatta Myers on post-award management](https://github.com/18F/Project-Leadership-Collective/wiki/May-2021:-Post-Award-Roles) 
 
 ### Closeout
 * Objective/goal: 
