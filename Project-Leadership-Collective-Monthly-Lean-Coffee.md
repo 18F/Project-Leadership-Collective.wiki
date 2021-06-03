@@ -10,34 +10,33 @@ We're going to be taking time once a month to hear from you all on what's on you
 
 **Join**
 
-Join ZoomGov Meeting
-https://gsa.zoomgov.com/j/1611948735?pwd=UTFUVlZmcWljTlpxNS9oNGkwaTJXUT09
+Join ZoomGov Meeting: 
+https://gsa.zoomgov.com/j/1614617554?pwd=ekNwZ1Qzakk2L3BmSmxKRkk5cGFCZz09
 
-Meeting ID: 161 194 8735
-Passcode: 561360
+Meeting ID: 161 461 7554
+Passcode: 201366
 One tap mobile
-+16692545252,,1611948735#,,,,*561360# US (San Jose)
-+15512851373,,1611948735#,,,,*561360# US
++16692545252,,1614617554#,,,,*201366# US (San Jose)
++16692161590,,1614617554#,,,,*201366# US (San Jose)
 
 Dial by your location
         +1 669 254 5252 US (San Jose)
+        +1 669 216 1590 US (San Jose)
         +1 551 285 1373 US
         +1 646 828 7666 US (New York)
-        +1 669 216 1590 US (San Jose)
         833 568 8864 US Toll-free
-Meeting ID: 161 194 8735
-Passcode: 561360
-Find your local number: https://gsa.zoomgov.com/u/axYqOYRAR
+Meeting ID: 161 461 7554
+Passcode: 201366
+Find your local number: https://gsa.zoomgov.com/u/amHSDq1uE
 
 Join by SIP
-1611948735@sip.zoomgov.com
+1614617554@sip.zoomgov.com
 
 Join by H.323
 161.199.138.10 (US West)
 161.199.136.10 (US East)
-Meeting ID: 161 194 8735
-Passcode: 561360
-
+Meeting ID: 161 461 7554
+Passcode: 201366
 
 **CC**
 
