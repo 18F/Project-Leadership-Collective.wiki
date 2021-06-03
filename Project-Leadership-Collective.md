@@ -26,7 +26,7 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 
 **Upcoming Meetings**
 * [May 2021: Post Award Roles](https://github.com/18F/Project-Leadership-Collective/wiki/May-2021:-Post-Award-Roles)
-* June
+* [June 2021: An exercise in rebalancing teams](https://github.com/18F/Project-Leadership-Collective/wiki/June-2021:-An-exercise-in-rebalancing-teams)
 * [July: Pivot at USFS Firewood](https://github.com/18F/Project-Leadership-Collective/wiki/July-2021:-Pivot-at-USFS-Firewood)
 
 **Past Meetings**
