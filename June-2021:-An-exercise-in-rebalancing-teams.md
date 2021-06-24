@@ -39,6 +39,6 @@ Meeting ID: 161 461 7554
 Passcode: 201366
 
 **CC**
-
+https://www.captionedtext.com/client/event.aspx?EventID=4826374&CustomerID=321
 
 [Project Leadership Collective homepage](https://github.com/18F/Project-Leadership-Community-of-Practice/wiki/Project-Leadership-Collective)
