@@ -6,7 +6,7 @@ We're going to be taking time once a month to hear from you all on what's on you
 
 **Speaker**
 
-**Brian, Julie, and Colin** will be moderating
+**Julie and Brian** will be moderating
 
 **Join**
 
