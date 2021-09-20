@@ -25,6 +25,7 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 * We'll host recurring Lean Coffees on the first friday of every month.  [Details here](https://github.com/18F/Project-Leadership-Collective/wiki/Project-Leadership-Collective-Monthly-Lean-Coffee)! 
 
 **Upcoming Meetings**
+* [September: Failing up, The NSDD Story](https://github.com/18F/Project-Leadership-Collective/wiki/September-2021:-Failing-up,-The-NSDD-Story)
 
 **Past Meetings**
 * [July: Pivot at USFS Firewood](https://github.com/18F/Project-Leadership-Collective/wiki/July-2021:-Pivot-at-USFS-Firewood)
