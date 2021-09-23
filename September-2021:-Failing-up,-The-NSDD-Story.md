@@ -2,7 +2,7 @@
 
 **Failing up: The NSDD Story**
 
-Description...  
+Sometimes you just know that a project isn’t going to work. You have a challenging partner, little or no influence on technological systems or access to their data. It’s not even really clear what you can do for them! This is the tale of one such project. But this one ended up producing a happy partner and real progress.
 
 **Speakers**
 
