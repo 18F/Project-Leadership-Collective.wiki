@@ -26,6 +26,7 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 
 **Upcoming Meetings**
 * [October 2021: Weekly Ships That Partners Want to Read](https://github.com/18F/Project-Leadership-Collective/wiki/October-2021:-Weekly-Ships-That-Partners-Want-to-Read)
+* [November 2021: Best practices incorporating acquisition in a Path Analysis](https://github.com/18F/Project-Leadership-Collective/wiki/November-2021:-Best-practices-incorporating-acquisition-in-a-Path-Analysis)
 
 **Past Meetings**
 * [September: Failing up, The NSDD Story](https://github.com/18F/Project-Leadership-Collective/wiki/September-2021:-Failing-up,-The-NSDD-Story)
