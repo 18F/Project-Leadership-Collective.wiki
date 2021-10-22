@@ -25,10 +25,10 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 * We'll host recurring Lean Coffees on the first friday of every month.  [Details here](https://github.com/18F/Project-Leadership-Collective/wiki/Project-Leadership-Collective-Monthly-Lean-Coffee)! 
 
 **Upcoming Meetings**
-* [October 2021: Weekly Ships That Partners Want to Read](https://github.com/18F/Project-Leadership-Collective/wiki/October-2021:-Weekly-Ships-That-Partners-Want-to-Read)
 * [November 2021: Best practices incorporating acquisition in a Path Analysis](https://github.com/18F/Project-Leadership-Collective/wiki/November-2021:-Best-practices-incorporating-acquisition-in-a-Path-Analysis)
 
 **Past Meetings**
+* [October 2021: Weekly Ships That Partners Want to Read](https://github.com/18F/Project-Leadership-Collective/wiki/October-2021:-Weekly-Ships-That-Partners-Want-to-Read)
 * [September: Failing up, The NSDD Story](https://github.com/18F/Project-Leadership-Collective/wiki/September-2021:-Failing-up,-The-NSDD-Story)
 * [July: Pivot at USFS Firewood](https://github.com/18F/Project-Leadership-Collective/wiki/July-2021:-Pivot-at-USFS-Firewood)
 * [June 2021: An exercise in rebalancing teams](https://github.com/18F/Project-Leadership-Collective/wiki/June-2021:-An-exercise-in-rebalancing-teams)
