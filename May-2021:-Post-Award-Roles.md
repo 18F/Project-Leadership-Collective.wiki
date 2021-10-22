@@ -4,6 +4,8 @@
 
 Miatta will discuss lessons learned from the post award phase of several engagements and the roles 18F plays with our agency partners to ensure successful performance outcomes.
 
+**[Video of Event](https://gsa-tts.slack.com/archives/C01JFUE1Y58/p1621621146008200?thread_ts=1621620846.008100&cid=C01JFUE1Y58)**
+
 **Speaker**
 
 **Miatta Myers** (she/her) is an experienced Acquisition Lead working in the Acquisition Chapter at 18F.
