@@ -4,6 +4,8 @@
 
 Sometimes you just know that a project isn’t going to work. You have a challenging partner, little or no influence on technological systems or access to their data. It’s not even really clear what you can do for them! This is the tale of one such project. But this one ended up producing a happy partner and real progress.
 
+**[Video of Event](https://gsa-tts.slack.com/archives/C01JFUE1Y58/p1632514738001500)**
+
 **Speakers**
 
 **Edwin Torres** and **Jeff Durland** worked on the Nuclear Smuggling Detection and Deterrence (NSDD) project.  Edwin supported as an engineer and Jeff as a content strategist.  
