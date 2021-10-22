@@ -4,6 +4,8 @@
 
 Logan will discuss lessons learned from writing weekly ships for a recent Path Analysis engagement. She will talk about the value of a great ship to partners, to TTS, and to yourself! 
 
+**[Video of Event](https://gsa-tts.slack.com/archives/C01JFUE1Y58/p16349310590046000)**
+
 **Speaker**
 
 **Logan McDonald** (she/her) is a consulting software engineer working in the Engineering Chapter at 18F.
