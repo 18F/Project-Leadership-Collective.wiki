@@ -4,6 +4,8 @@
 
 Jacklynn will will walk through an exercise she ran with her team to help start a conversation on rebalancing work to see if it might benefit others. After, I hope to hear what has worked for other teams.
 
+**[Video of Event](https://gsa-tts.slack.com/archives/C01JFUE1Y58/p1624648542007100?thread_ts=1624644087.005600&cid=C01JFUE1Y58)**
+
 **Speaker**
 
 **Jacklynn Pham** (she/her) is a designer at 18F.
