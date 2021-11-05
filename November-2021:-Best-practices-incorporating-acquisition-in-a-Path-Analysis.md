@@ -4,6 +4,8 @@
 
 Miatta, Stacy, and Brian will  be sharing some best practices for incorporating acquisition into a path analysis (not to include assisted acquisition).  Please join us to share your experiences and best practices, too.
 
+[Video of event](https://gsa.enterprise.slack.com/files/U01HT0QNPSB/F02LRBNN4G1/plc05nov21.mp4)
+
 **Speakers**
 
 **Miatta Myers** (she/her) and **Stacy Dion** (she/her) are acquisition specialists supporting the Acquisition Chapter at 18F.
