@@ -1,8 +1,8 @@
 **Friday, December 3rd, 1:30pm ET, 2021**
 
-**Best practices incorporating acquisition in a Path Analysis**
+**The Great Meeting Audit**
 
-Erin will....
+📅 Is your calendar feeling bananas with meetings? Are those meetings feeling productive and useful? Do you have enough interrupted focus time to get stuff done? You might be ready for a meeting audit! A meeting audit can be either a solo or group exercise with your team, to consider which meetings feel most useful and help yourself avoid meeting-overload. Erin will tell you more about meeting audits and why it might be a good time for you to do one!
 
 **Speakers**
 
