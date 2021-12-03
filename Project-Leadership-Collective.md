@@ -25,7 +25,7 @@ The Project Leadership Collective (PLC) provides 18F staff an opportunity to sha
 * We'll host recurring Lean Coffees on the first friday of every month.  [Details here](https://github.com/18F/Project-Leadership-Collective/wiki/Project-Leadership-Collective-Monthly-Lean-Coffee)! 
 
 **Upcoming Meetings**
-* December 2021: Meeting audits
+* [December 2021: The Great Meeting Audit](https://github.com/18F/Project-Leadership-Collective/wiki/December-2021:-The-Great-Meeting-Audit)
 
 **Past Meetings**
 * [November 2021: Best practices incorporating acquisition in a Path Analysis](https://github.com/18F/Project-Leadership-Collective/wiki/November-2021:-Best-practices-incorporating-acquisition-in-a-Path-Analysis)
