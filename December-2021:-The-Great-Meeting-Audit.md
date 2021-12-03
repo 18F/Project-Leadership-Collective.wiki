@@ -6,9 +6,7 @@
 
 **Speakers**
 
-**Erin Strenio** (she/her) are ....
-
-**Join**
+**Erin Strenio** (she/her) is an 18F content strategist
 
 
 **CC**
